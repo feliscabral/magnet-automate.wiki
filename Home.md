@@ -1,7 +1,7 @@
 Welcome to the magnet-automate wiki!
 # Examples
 
-### Tagging Text Strings
+### Basic Usage
 Documents, OCR, email bodies, email attachments (antying in the AXIOM Preview Pane) must use the internal `PREVIEW` Definition Name.
 | Tag Name  | Definition Name | Operation | Definition Value | Result |
 | --------- | --------------- | --------- | ---------------- | ------ |
